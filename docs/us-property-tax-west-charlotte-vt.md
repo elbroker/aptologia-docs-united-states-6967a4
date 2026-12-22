@@ -1,0 +1,13 @@
+# Property Taxes in West Charlotte, VT: $8,125 a Year (1.71%)
+
+> The typical homeowner in West Charlotte, VT pays $8,125 a year in property taxes, or 1.71% of the value of a typical home ($476,100). That is 161% more than…
+
+## Key findings
+
+1. How much are property taxes in West Charlotte? The median is $8,125 a year, or 1.71% of the home’s value.
+2. Are property taxes high in West Charlotte? Owners pay 1.71% of home value, against 1.59% in Vermont and 0.94% nationwide.
+3. How much is property tax on a $300,000 house in West Charlotte? About $5,120 a year, or $427 a month, at a rate of 1.71%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/west-charlotte-vt](https://www.aptologia.com/us/property-tax/west-charlotte-vt)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
