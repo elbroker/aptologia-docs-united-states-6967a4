@@ -1,0 +1,12 @@
+# 22 Luxury Apartments for Rent in ZIP 77801 (Bryan area)
+
+> Luxury Apartments for Rent in ZIP 77801 (Bryan area): 22 listings, from $3,575. Median $3,975/mo. Prices in USD per month. Figures from active listings,…
+
+## What the data shows
+
+1. What is the median rent of luxury apartments for rent in ZIP 77801 (Bryan area)? There are 22 luxury apartments for rent in ZIP 77801 (Bryan area) today. The median rent is $3,975 per month; 8 in 10 are between $3,578 and $8,773. Per sq ft: $1.69.
+2. How many luxury apartments for rent in ZIP 77801 (Bryan area) are there? 22 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/bryan-tx/77801/luxury](https://www.aptologia.com/us/rent/bryan-tx/77801/luxury)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
